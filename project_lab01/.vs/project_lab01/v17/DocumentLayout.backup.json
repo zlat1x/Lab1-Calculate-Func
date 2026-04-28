@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\uni\\proga\\folab01\\project_lab01\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B85B0B9D-0ADB-4612-BDE7-9F70B10D5F64}|project_lab01.vcxproj|D:\\uni\\proga\\folab01\\project_lab01\\lab01.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B85B0B9D-0ADB-4612-BDE7-9F70B10D5F64}|project_lab01.vcxproj|solutionrelative:lab01.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "lab01.cpp",
+              "DocumentMoniker": "D:\\uni\\proga\\folab01\\project_lab01\\lab01.cpp",
+              "RelativeDocumentMoniker": "lab01.cpp",
+              "ToolTip": "D:\\uni\\proga\\folab01\\project_lab01\\lab01.cpp",
+              "RelativeToolTip": "lab01.cpp",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAADYAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-10-14T12:40:36.101Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
